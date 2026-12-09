@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KULT — Студия стрижек и ухода в центре Москвы</title>
+  <meta name="description" content="Современная студия стрижек и ухода на Покровке. Стрижки на любую длину, укладка и оформление бороды по фиксированной цене. Онлайн-запись без звонков." />
+  <meta name="theme-color" content="#faf8f5" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+  <!-- =====================================================================
+       ШАПКА САЙТА
+       ===================================================================== -->
+  <header class="header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="KULT Studio — на главную">
+        <span class="logo__mark" aria-hidden="true">K</span>
+        <span class="logo__wordmark">KULT</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#services" class="nav__link" data-nav-link="services">Услуги и цены</a></li>
+          <li><a href="#masters" class="nav__link" data-nav-link="masters">Команда</a></li>
+          <li><a href="#craft" class="nav__link" data-nav-link="craft">Подход</a></li>
+          <li><a href="#reviews" class="nav__link" data-nav-link="reviews">Отзывы</a></li>
+          <li><a href="#location" class="nav__link" data-nav-link="location">Как нас найти</a></li>
+        </ul>
+
+        <div class="nav__mobile-footer">
+          <a href="tel:+79991234567" class="nav__mobile-phone">+7 (999) 123-45-67</a>
+          <a href="#booking" class="btn btn--primary btn--full">Записаться онлайн</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79991234567" class="header__phone">+7 (999) 123-45-67</a>
+        <a href="#booking" class="btn btn--primary btn--sm header__cta">Записаться</a>
+        <button
+          class="burger"
+          id="burgerBtn"
+          type="button"
+          aria-label="Открыть меню навигации"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         ПЕРВЫЙ ЭКРАН (HERO)
+         =================================================================== -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span>ул. Покровка, 18 • Ежедневно 10:00–22:00</span>
+          </div>
+
+          <h1 class="hero__title">
+            Стрижки и укладка, с которыми <span>комфортно каждый день</span>
+          </h1>
+
+          <p class="hero__lead">
+            Работаем по записи в центре города: стрижки на любую длину, оформление бороды и укладка по фиксированной цене без скрытых доплат.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+            <a href="#services" class="btn btn--outline">Смотреть прайс</a>
+          </div>
+
+          <dl class="hero__meta">
+            <div class="hero__stat">
+              <dt class="hero__stat-label">Яндекс.Карты</dt>
+              <dd class="hero__stat-val">4.8 <span class="hero__star" aria-hidden="true">★</span></dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">Постоянных гостей</dt>
+              <dd class="hero__stat-val">1 200+</dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">Средний визит</dt>
+              <dd class="hero__stat-val">45 мин</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media">
+          <figure class="hero__figure">
+            <div class="hero__frame">
+              <img
+                src="./assets/hero.jpg"
+                alt="Мастер студии KULT делает стрижку и укладку в светлом зале"
+                width="1200"
+                height="801"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="hero__caption-pill">
+              <div class="hero__caption-text">
+                <span class="hero__caption-title">Стрижка + укладка</span>
+                <span class="hero__caption-sub">Мытьё и стайлинг включены</span>
+              </div>
+              <span class="hero__caption-price">1 800 ₽</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ПОЛОСА ДОВЕРИЯ (ПРИНЦИПЫ РАБОТЫ)
+         =================================================================== -->
+    <section class="trust" aria-label="Принципы студии">
+      <div class="container">
+        <ol class="trust__grid">
+          <li class="trust__item">
+            <span class="trust__num" aria-hidden="true">01</span>
+            <div>
+              <h2 class="trust__title">Фиксированный прайс</h2>
+              <p class="trust__desc">Стоимость известна до начала стрижки — без доплат за мытьё и укладку.</p>
+            </div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__num" aria-hidden="true">02</span>
+            <div>
+              <h2 class="trust__title">Ежедневно до 22:00</h2>
+              <p class="trust__desc">Открыты с 10:00 до 22:00 без выходных — удобно зайти до или после работы.</p>
+            </div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__num" aria-hidden="true">03</span>
+            <div>
+              <h2 class="trust__title">Любая длина и форма</h2>
+              <p class="trust__desc">От чистого фейда и кропа до объёмных стрижек ножницами.</p>
+            </div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__num" aria-hidden="true">04</span>
+            <div>
+              <h2 class="trust__title">Запись за 30 секунд</h2>
+              <p class="trust__desc">Выберите услугу, мастера и удобное окно — подтвердим в чате или звонком.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         УСЛУГИ И ПРОЗРАЧНЫЙ ПРАЙС
+         =================================================================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Прайс-лист</span>
+            <h2 class="section-title">Услуги и цены</h2>
+          </div>
+          <p class="section-subtitle">
+            Нажмите «Выбрать» — услуга, длительность и цена сразу обновятся в заявке ниже.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Категории услуг">
+          <button
+            class="tab-btn is-active"
+            type="button"
+            role="tab"
+            id="tab-all"
+            aria-selected="true"
+            aria-controls="servicesGrid"
+            tabindex="0"
+            data-tab="all"
+          >Все услуги</button>
+          <button
+            class="tab-btn"
+            type="button"
+            role="tab"
+            id="tab-hair"
+            aria-selected="false"
+            aria-controls="servicesGrid"
+            tabindex="-1"
+            data-tab="hair"
+          >Стрижки</button>
+          <button
+            class="tab-btn"
+            type="button"
+            role="tab"
+            id="tab-beard"
+            aria-selected="false"
+            aria-controls="servicesGrid"
+            tabindex="-1"
+            data-tab="beard"
+          >Борода и уход</button>
+          <button
+            class="tab-btn"
+            type="button"
+            role="tab"
+            id="tab-combo"
+            aria-selected="false"
+            aria-controls="servicesGrid"
+            tabindex="-1"
+            data-tab="combo"
+          >Комплексы</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid" role="tabpanel" aria-labelledby="tab-all">
+          <article class="service-card is-selected" data-category="hair" data-service-id="haircut-classic">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-badge service-badge--popular">Частый выбор</span>
+                <span class="service-card__time">45 мин</span>
+              </div>
+              <h3 class="service-card__name">Стрижка (короткая / фейд / классика)</h3>
+              <p class="service-card__desc">Подбор формы с учётом роста волос, мытьё головы дважды и повседневная укладка.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">1 800 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="true"
+                data-book-service="Стрижка (короткая / фейд / классика) — 1 800 ₽"
+              >Выбрано ✓</button>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured" data-category="combo" data-service-id="combo-hair-beard">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-badge service-badge--save">Экономия 400 ₽</span>
+                <span class="service-card__time">75 мин</span>
+              </div>
+              <h3 class="service-card__name">Комплекс: Стрижка + Борода</h3>
+              <p class="service-card__desc">Полный образ за один визит: стрижка любой формы и оформление бороды с тёплым полотенцем.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">2 800 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Комплекс: Стрижка + Борода — 2 800 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="hair" data-service-id="haircut-long">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">60 мин</span>
+              </div>
+              <h3 class="service-card__name">Удлинённая стрижка ножницами</h3>
+              <p class="service-card__desc">Текстура, каскад, работа с объёмом и пробором без резких переходов.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">2 200 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Удлинённая стрижка ножницами — 2 200 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="hair" data-service-id="haircut-clipper">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">30 мин</span>
+              </div>
+              <h3 class="service-card__name">Стрижка машинкой (1–2 насадки)</h3>
+              <p class="service-card__desc">Чистый контур на висках и затылке, мытьё головы и лёгкий стайлинг.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">1 100 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Стрижка машинкой — 1 100 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="beard" data-service-id="beard-care">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">40 мин</span>
+              </div>
+              <h3 class="service-card__name">Оформление бороды и контуров</h3>
+              <p class="service-card__desc">Выстраивание симметрии, тёплое полотенце, доработка шейвером и увлажняющее масло.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">1 400 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Оформление бороды и контуров — 1 400 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="beard" data-service-id="styling-wash">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">25 мин</span>
+              </div>
+              <h3 class="service-card__name">Укладка и мытьё головы</h3>
+              <p class="service-card__desc">Освежающее мытьё с лёгким массажем и быстрая укладка перед встречей или съёмкой.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">900 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Укладка и мытьё головы — 900 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="hair" data-service-id="haircut-kids">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">40 мин</span>
+              </div>
+              <h3 class="service-card__name">Подростковая и детская стрижка</h3>
+              <p class="service-card__desc">Спокойный подход для гостей от 5 до 14 лет, аккуратная форма и без спешки.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">1 300 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Подростковая и детская стрижка — 1 300 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="combo" data-service-id="combo-scalp">
+            <div class="service-card__main">
+              <div class="service-card__meta">
+                <span class="service-card__time">60 мин</span>
+              </div>
+              <h3 class="service-card__name">Стрижка + Уход для кожи головы</h3>
+              <p class="service-card__desc">Стрижка любой формы, мягкий очищающий пилинг, расслабляющий массаж и укладка.</p>
+            </div>
+            <div class="service-card__right">
+              <div class="service-card__price">2 300 ₽</div>
+              <button
+                class="btn btn--outline btn--sm service-select-btn"
+                type="button"
+                aria-pressed="false"
+                data-book-service="Стрижка + Уход для кожи головы — 2 300 ₽"
+              >Выбрать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         КОМАНДА МАСТЕРОВ
+         =================================================================== -->
+    <section class="section section--alt" id="masters">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Команда</span>
+            <h2 class="section-title">Наши барберы</h2>
+          </div>
+          <p class="section-subtitle">
+            Все мастера владеют полным набором техник — отличаются лишь подача, темп работы и подход к форме. Выбирайте того, с кем комфортнее.
+          </p>
+        </div>
+
+        <div class="masters-grid">
+          <article class="master-card" data-master-card="Алина Сафонова">
+            <div class="master-card__photo">
+              <img
+                src="./assets/barber-1.jpg"
+                alt="Барбер Алина Сафонова"
+                width="900"
+                height="1132"
+                loading="lazy"
+                decoding="async"
+                class="master-card__img--alina"
+              />
+            </div>
+            <div class="master-card__body">
+              <h3 class="master-card__name">Алина Сафонова</h3>
+              <p class="master-card__bio">Работает чётко и спокойно. Любит чистые линии, сбалансированные силуэты и аккуратный результат, который долго держит вид.</p>
+              <button class="btn btn--outline btn--full master-select-btn" type="button" data-book-master="Алина Сафонова">Записаться к Алине</button>
+            </div>
+          </article>
+
+          <article class="master-card" data-master-card="Дарья Мельникова">
+            <div class="master-card__photo">
+              <img
+                src="./assets/barber-2.jpg"
+                alt="Барбер Дарья Мельникова"
+                width="900"
+                height="1350"
+                loading="lazy"
+                decoding="async"
+                class="master-card__img--daria"
+              />
+            </div>
+            <div class="master-card__body">
+              <h3 class="master-card__name">Дарья Мельникова</h3>
+              <p class="master-card__bio">Предпочитает естественный объём и живую текстуру. Подсказывает простые варианты укладки, не требующие много времени утром.</p>
+              <button class="btn btn--outline btn--full master-select-btn" type="button" data-book-master="Дарья Мельникова">Записаться к Дарье</button>
+            </div>
+          </article>
+
+          <article class="master-card" data-master-card="Кристина Орлова">
+            <div class="master-card__photo master-card__photo--cool">
+              <img
+                src="./assets/barber-3.jpg"
+                alt="Барбер Кристина Орлова"
+                width="900"
+                height="1125"
+                loading="lazy"
+                decoding="async"
+                class="master-card__img--kristina"
+              />
+            </div>
+            <div class="master-card__body">
+              <h3 class="master-card__name">Кристина Орлова</h3>
+              <p class="master-card__bio">Подробно уточняет все пожелания до начала стрижки и работает в комфортном темпе, чтобы процесс не утомлял.</p>
+              <button class="btn btn--outline btn--full master-select-btn" type="button" data-book-master="Кристина Орлова">Записаться к Кристине</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ПОДХОД И АТМОСФЕРА
+         =================================================================== -->
+    <section class="section" id="craft">
+      <div class="container craft-grid">
+        <div class="craft__image">
+          <img
+            src="./assets/craft.jpg"
+            alt="Мастер в чёрном фартуке работает над стрижкой в студии KULT"
+            width="1200"
+            height="1800"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="craft__content">
+          <span class="eyebrow">Комфорт и качество</span>
+          <h2 class="section-title">Что входит в каждый визит</h2>
+
+          <ul class="checklist">
+            <li class="checklist__item">
+              <span class="checklist__num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="checklist__title">Консультация до старта</h3>
+                <p class="checklist__text">Можно прийти без референса — обсудим форму, учтём направление роста волос и сразу назовём итоговую стоимость.</p>
+              </div>
+            </li>
+            <li class="checklist__item">
+              <span class="checklist__num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="checklist__title">Двойное мытьё головы</h3>
+                <p class="checklist__text">Освежаем волосы перед стрижкой и тщательно смываем всё лишнее после, чтобы вы могли сразу ехать по делам.</p>
+              </div>
+            </li>
+            <li class="checklist__item">
+              <span class="checklist__num" aria-hidden="true">03</span>
+              <div>
+                <h3 class="checklist__title">Напитки и укладка включены</h3>
+                <p class="checklist__text">Кофе, чай или вода на выбор, аккуратная укладка по итогу и понятные рекомендации для дома без навязывания банок.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="#booking" class="btn btn--primary">Выбрать удобное время</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ОТЗЫВЫ
+         =================================================================== -->
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Отзывы гостей</span>
+            <h2 class="section-title">Что говорят о студии</h2>
+          </div>
+          <p class="section-subtitle">
+            Главная оценка — когда форма держится аккуратно через 2–3 недели, а не только сразу после кресла.
+          </p>
+        </div>
+
+        <div class="reviews-editorial">
+          <article class="review-card review-card--featured">
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">
+              <span aria-hidden="true">★★★★★</span>
+              <span class="review-card__score">5.0</span>
+            </div>
+
+            <p class="review-card__text">
+              «Просил оставить длину сверху на кудрях и аккуратно убрать виски с затылком — сделали ровно то, что хотел. Сфоткал сразу после кресла.»
+            </p>
+
+            <div class="review-card__gallery">
+              <div class="review-card__photos">
+                <button
+                  type="button"
+                  class="review-photo-btn"
+                  data-open-photo="./assets/review-1.jpg"
+                  data-photo-alt="Фото стрижки гостя — вид справа"
+                  aria-label="Открыть фото стрижки справа крупным планом"
+                >
+                  <img
+                    src="./assets/review-1.jpg"
+                    alt="Фото стрижки гостя — вид справа"
+                    width="576"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <button
+                  type="button"
+                  class="review-photo-btn"
+                  data-open-photo="./assets/review-2.jpg"
+                  data-photo-alt="Фото стрижки гостя — вид слева"
+                  aria-label="Открыть фото стрижки слева крупным планом"
+                >
+                  <img
+                    src="./assets/review-2.jpg"
+                    alt="Фото стрижки гостя — вид слева"
+                    width="576"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              </div>
+              <span class="review-card__photo-hint">2 фото • нажать для просмотра</span>
+            </div>
+
+            <div class="review-card__footer">
+              <strong>Илья М.</strong>
+              <span>Яндекс.Карты • 4 дня назад</span>
+            </div>
+          </article>
+
+          <div class="reviews-stack">
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="Оценка 4 из 5">
+                <span aria-hidden="true">★★★★☆</span>
+                <span class="review-card__score">4.0</span>
+              </div>
+              <p class="review-card__text">
+                «Подстригли хорошо, Дарья поправила асимметрию на висках, цена совпала с сайтом. Снял звезду за ожидание 15 минут — предыдущий клиент задержался, и во дворе было сложно развернуться.»
+              </p>
+              <div class="review-card__footer">
+                <strong>Артём В.</strong>
+                <span>2ГИС • 2 недели назад</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="Оценка 5 из 5">
+                <span aria-hidden="true">★★★★★</span>
+                <span class="review-card__score">5.0</span>
+              </div>
+              <p class="review-card__text">
+                «Нормальное место рядом с метро. Записался вечером на следующий день, уложились ровно в 45 минут. Понравилось, что не навязывают лишние банки с косметикой.»
+              </p>
+              <div class="review-card__footer">
+                <strong>Денис Л.</strong>
+                <span>Яндекс.Карты • месяц назад</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         РАЗДЕЛ «КАК НАС НАЙТИ» С ИНТЕРАКТИВНОЙ КАРТОЙ
+         =================================================================== -->
+    <section class="section" id="location">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Локация</span>
+            <h2 class="section-title">Как нас найти</h2>
+          </div>
+          <p class="section-subtitle">
+            5 минут пешком от метро «Китай-город» или «Чистые пруды». Вход с тихого дворика, без проходных и лестниц.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <dl class="location-list">
+              <div class="location-item">
+                <dt class="location-item__label">Адрес студии</dt>
+                <dd class="location-item__val">Москва, ул. Покровка, д. 18, стр. 1</dd>
+                <dd class="location-item__hint">Вход через арку слева от кофейни, 1-й этаж, вывеска KULT.</dd>
+              </div>
+
+              <div class="location-item">
+                <dt class="location-item__label">Ближайшее метро</dt>
+                <dd class="location-item__val">Китай-город / Чистые пруды</dd>
+                <dd class="location-item__hint">Около 5–7 минут спокойным шагом вдоль Покровки.</dd>
+              </div>
+
+              <div class="location-item">
+                <dt class="location-item__label">График и парковка</dt>
+                <dd class="location-item__val">Ежедневно с 10:00 до 22:00</dd>
+                <dd class="location-item__hint">Для гостей есть 2 места во дворе — позвоните за 10 минут, откроем шлагбаум.</dd>
+              </div>
+
+              <div class="location-item">
+                <dt class="location-item__label">Телефон администратора</dt>
+                <dd class="location-item__val location-item__phone"><a href="tel:+79991234567">+7 (999) 123-45-67</a></dd>
+              </div>
+            </dl>
+
+            <div class="location-actions-wrap">
+              <div class="location-actions">
+                <button class="btn btn--outline btn--sm" type="button" id="copyAddressBtn" data-copy="Москва, ул. Покровка, д. 18, стр. 1">
+                  Скопировать адрес
+                </button>
+                <a class="btn btn--primary btn--sm" href="https://yandex.ru/maps/?pt=37.646435,55.758782&z=17&l=map" target="_blank" rel="noopener noreferrer">
+                  Яндекс.Карты ↗
+                </a>
+                <a class="btn btn--outline btn--sm" href="https://2gis.ru/moscow/search/Покровка%2018" target="_blank" rel="noopener noreferrer">
+                  2ГИС ↗
+                </a>
+              </div>
+              <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="map-embed-card">
+            <iframe
+              class="map-iframe"
+              title="Карта проезда: Москва, ул. Покровка, 18"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=37.6420%2C55.7563%2C37.6510%2C55.7612&amp;layer=mapnik&amp;marker=55.758782%2C37.646435"
+            ></iframe>
+            <div class="map-caption">
+              <span>Точка на карте: ул. Покровка, 18</span>
+              <a href="https://www.openstreetmap.org/?mlat=55.758782&amp;mlon=37.646435#map=17/55.758782/37.646435" target="_blank" rel="noopener noreferrer" class="link-btn">
+                Открыть крупнее ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ФОРМА ОНЛАЙН-ЗАПИСИ
+         =================================================================== -->
+    <section class="section section--alt" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Онлайн-запись</span>
+            <h2 class="section-title">Занять удобное время</h2>
+          </div>
+          <p class="section-subtitle">
+            Оставьте контакты за 30 секунд — администратор перезвонит или напишет в мессенджер для подтверждения окна.
+          </p>
+        </div>
+
+        <div class="booking-wrap">
+          <aside class="booking-sidebar" aria-label="Сводка визита">
+            <div class="visit-summary" id="visitSummary">
+              <div class="visit-summary__head">
+                <span class="visit-summary__eyebrow">Ваш визит</span>
+                <span class="visit-summary__tag">Без предоплаты</span>
+              </div>
+
+              <dl class="visit-summary__rows">
+                <div class="visit-summary__row">
+                  <dt>Услуга</dt>
+                  <dd id="summaryService">Стрижка (короткая / фейд / классика)</dd>
+                </div>
+                <div class="visit-summary__row">
+                  <dt>Мастер</dt>
+                  <dd id="summaryMaster">Любой свободный мастер</dd>
+                </div>
+                <div class="visit-summary__row">
+                  <dt>Время</dt>
+                  <dd id="summaryTime">Ближайшее свободное окно</dd>
+                </div>
+              </dl>
+
+              <div class="visit-summary__total">
+                <span class="visit-summary__total-label">Итого за визит</span>
+                <span class="visit-summary__total-val" id="summaryTotal">1 800 ₽ • 45 мин</span>
+              </div>
+            </div>
+
+            <div class="booking-info">
+              <ul class="booking-perks">
+                <li><span aria-hidden="true">✓</span> Перенос или отмена бесплатно за 2 часа до визита</li>
+                <li><span aria-hidden="true">✓</span> Оплата на месте после стрижки — картой или наличными</li>
+                <li><span aria-hidden="true">✓</span> Можно прийти с референсом или подобрать форму с мастером</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="booking-form-card">
+            <div id="bookingFormWrap">
+              <h3 class="booking-form-card__title">Заявка на визит</h3>
+
+              <form class="form-grid" id="bookingForm" novalidate>
+                <div class="form-field">
+                  <label for="nameInput">Ваше имя *</label>
+                  <input
+                    type="text"
+                    id="nameInput"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Например, Андрей"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-describedby="nameError"
+                    required
+                  />
+                  <span class="field-error" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="phoneInput">Телефон *</label>
+                  <input
+                    type="tel"
+                    id="phoneInput"
+                    name="phone"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    placeholder="+7 (999) 000-00-00"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-describedby="phoneError"
+                    required
+                  />
+                  <span class="field-error" id="phoneError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="serviceSelect">Услуга</label>
+                  <select id="serviceSelect" name="service">
+                    <option value="Стрижка (короткая / фейд / классика) — 1 800 ₽" data-short="Стрижка (короткая / фейд / классика)" data-price="1 800 ₽" data-duration="45 мин">Стрижка (короткая / фейд / классика) — 1 800 ₽</option>
+                    <option value="Комплекс: Стрижка + Борода — 2 800 ₽" data-short="Комплекс: Стрижка + Борода" data-price="2 800 ₽" data-duration="75 мин">Комплекс: Стрижка + Борода — 2 800 ₽</option>
+                    <option value="Удлинённая стрижка ножницами — 2 200 ₽" data-short="Удлинённая стрижка ножницами" data-price="2 200 ₽" data-duration="60 мин">Удлинённая стрижка ножницами — 2 200 ₽</option>
+                    <option value="Стрижка машинкой — 1 100 ₽" data-short="Стрижка машинкой" data-price="1 100 ₽" data-duration="30 мин">Стрижка машинкой — 1 100 ₽</option>
+                    <option value="Оформление бороды и контуров — 1 400 ₽" data-short="Оформление бороды и контуров" data-price="1 400 ₽" data-duration="40 мин">Оформление бороды и контуров — 1 400 ₽</option>
+                    <option value="Укладка и мытьё головы — 900 ₽" data-short="Укладка и мытьё головы" data-price="900 ₽" data-duration="25 мин">Укладка и мытьё головы — 900 ₽</option>
+                    <option value="Подростковая и детская стрижка — 1 300 ₽" data-short="Подростковая и детская стрижка" data-price="1 300 ₽" data-duration="40 мин">Подростковая и детская стрижка — 1 300 ₽</option>
+                    <option value="Стрижка + Уход для кожи головы — 2 300 ₽" data-short="Стрижка + Уход для кожи головы" data-price="2 300 ₽" data-duration="60 мин">Стрижка + Уход для кожи головы — 2 300 ₽</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="masterSelect">Мастер</label>
+                  <select id="masterSelect" name="master">
+                    <option value="Любой свободный мастер">Любой свободный мастер</option>
+                    <option value="Алина Сафонова">Алина Сафонова</option>
+                    <option value="Дарья Мельникова">Дарья Мельникова</option>
+                    <option value="Кристина Орлова">Кристина Орлова</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <span class="chips-label" id="dayChipsLabel">Когда удобно прийти</span>
+                  <div class="chips-group" role="group" aria-labelledby="dayChipsLabel">
+                    <button type="button" class="chip-btn" data-day-chip="Сегодня" aria-pressed="false">Сегодня</button>
+                    <button type="button" class="chip-btn" data-day-chip="Завтра" aria-pressed="false">Завтра</button>
+                    <button type="button" class="chip-btn" data-day-chip="В выходные" aria-pressed="false">В выходные</button>
+                    <button type="button" class="chip-btn" data-day-chip="Другой день" aria-pressed="false">Другой день</button>
+                  </div>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <span class="chips-label" id="timeChipsLabel">Предпочтительное время</span>
+                  <div class="chips-group" role="group" aria-labelledby="timeChipsLabel">
+                    <button type="button" class="chip-btn chip-btn--tabular" data-time-chip="10:00–13:00" aria-pressed="false">10:00–13:00</button>
+                    <button type="button" class="chip-btn chip-btn--tabular" data-time-chip="13:00–17:00" aria-pressed="false">13:00–17:00</button>
+                    <button type="button" class="chip-btn chip-btn--tabular" data-time-chip="17:00–20:00" aria-pressed="false">17:00–20:00</button>
+                    <button type="button" class="chip-btn chip-btn--tabular" data-time-chip="20:00–22:00" aria-pressed="false">20:00–22:00</button>
+                  </div>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="timeInput">Уточнение по времени или пожелание</label>
+                  <input
+                    type="text"
+                    id="timeInput"
+                    name="time"
+                    placeholder="Например: завтра после 18:30, нужна парковка во дворе"
+                  />
+                </div>
+
+                <div class="consent">
+                  <input
+                    type="checkbox"
+                    id="consentCheckbox"
+                    aria-invalid="false"
+                    aria-describedby="consentError"
+                  />
+                  <label for="consentCheckbox">
+                    Я даю согласие на обработку персональных данных в соответствии с 152-ФЗ и
+                    <button type="button" class="link-btn" data-open-policy>Политикой конфиденциальности</button>.
+                  </label>
+                </div>
+                <span class="field-error form-field--full" id="consentError" role="alert"></span>
+
+                <input
+                  type="text"
+                  name="website"
+                  id="websiteField"
+                  class="sr-only"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                />
+
+                <div class="form-submit-error form-field--full" id="submitError" role="alert" hidden></div>
+
+                <div class="form-field--full">
+                  <button type="submit" class="btn btn--primary btn--full" id="submitBookingBtn">Отправить заявку</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="booking-confirmation" id="bookingConfirmation" hidden aria-live="polite">
+              <div class="booking-confirmation__badge" aria-hidden="true">✓</div>
+              <h3 class="booking-confirmation__title" id="confirmTitle">Заявка принята</h3>
+              <p class="booking-confirmation__lead" id="confirmLead"></p>
+              <dl class="booking-confirmation__details" id="confirmDetails"></dl>
+              <button type="button" class="btn btn--outline" id="newBookingBtn">Оформить ещё одну запись</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       ФУТЕР
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#top" class="logo" aria-label="KULT Studio — наверх">
+            <span class="logo__mark" aria-hidden="true">K</span>
+            <span class="logo__wordmark">KULT</span>
+          </a>
+          <p class="footer__desc">
+            Студия стрижек и ухода в центре Москвы. Стрижки на любую длину, укладка и оформление бороды по фиксированной цене.
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <div class="footer__col-title">Разделы</div>
+          <ul class="footer__links">
+            <li><a href="#services">Услуги и цены</a></li>
+            <li><a href="#masters">Команда</a></li>
+            <li><a href="#craft">Подход</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#location">Как нас найти</a></li>
+            <li><a href="#booking">Онлайн-запись</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contacts">
+          <div class="footer__col-title">Контакты</div>
+          <p class="footer__contact-line">Москва, ул. Покровка, д. 18, стр. 1</p>
+          <p class="footer__contact-line">Ежедневно, 10:00–22:00</p>
+          <p class="footer__contact-line footer__phone">
+            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div>© 2026 KULT Studio</div>
+        <div>
+          <button type="button" class="link-btn" data-open-policy>Политика конфиденциальности (152-ФЗ)</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       МОБИЛЬНЫЙ ЛИПКИЙ CTA-БАР (<=768px)
+       ===================================================================== -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-hidden="true">
+    <div class="mobile-sticky-bar__info">
+      <span class="mobile-sticky-bar__service" id="stickyServiceName">Стрижка (короткая / фейд / классика)</span>
+      <span class="mobile-sticky-bar__price" id="stickyServicePrice">1 800 ₽ • 45 мин</span>
+    </div>
+    <a href="#booking" class="btn btn--primary mobile-sticky-bar__btn">Записаться</a>
+  </div>
+
+  <!-- =====================================================================
+       НЕНАВЯЗЧИВЫЙ TOAST-ФИДБЭК
+       ===================================================================== -->
+  <div class="toast" id="appToast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast__text" id="toastText"></span>
+    <a href="#booking" class="toast__action" id="toastAction">К записи ↓</a>
+  </div>
+
+  <!-- =====================================================================
+       МОДАЛЬНОЕ ОКНО: ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ
+       ===================================================================== -->
+  <div class="modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle" hidden>
+    <div class="modal__dialog">
+      <div class="modal__head">
+        <h3 id="policyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal__close" id="closePolicyBtn" aria-label="Закрыть окно">✕</button>
+      </div>
+      <div class="modal__text">
+        <p>Настоящий документ определяет порядок обработки и защиты персональных данных гостей студии KULT Studio (г. Москва, ул. Покровка, д. 18, стр. 1) в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».</p>
+        <p><strong>Какие данные обрабатываются:</strong> имя, контактный номер телефона и выбранные параметры визита, добровольно указанные в форме онлайн-записи, исключительно для подтверждения времени и связи по вопросам записи.</p>
+        <p><strong>Хранение и передача:</strong> персональные данные не передаются третьим лицам и не используются для рекламных рассылок без отдельного согласия гостя.</p>
+        <p><strong>Отзыв согласия:</strong> вы можете запросить уточнение или удаление своих данных по телефону <a href="tel:+79991234567" class="link-btn">+7 (999) 123-45-67</a> или в студии у администратора.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       МОДАЛЬНОЕ ОКНО: ПРОСМОТР ФОТО ИЗ ОТЗЫВА
+       ===================================================================== -->
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="photoTitle" hidden>
+    <div class="modal__dialog modal__dialog--photo">
+      <div class="modal__head">
+        <h3 id="photoTitle">Фото из отзыва</h3>
+        <button type="button" class="modal__close" id="closePhotoBtn" aria-label="Закрыть окно">✕</button>
+      </div>
+      <img alt="Результат стрижки крупным планом" class="modal__photo-img" id="modalPhotoImg" decoding="async" />
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
