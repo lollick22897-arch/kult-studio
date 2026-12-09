@@ -18,6 +18,16 @@ function cleanText(value, maxLen = 160) {
   return String(value ?? '').trim().slice(0, maxLen);
 }
 
+function normalizeRuPhoneDigits(phone) {
+  let digits = String(phone ?? '').replace(/\D/g, '');
+  if (digits.length === 11 && digits.startsWith('8')) {
+    digits = '7' + digits.slice(1);
+  } else if (digits.length === 10) {
+    digits = '7' + digits;
+  }
+  return digits;
+}
+
 export async function POST(request) {
   let payload;
   try {
@@ -67,27 +77,54 @@ export async function POST(request) {
   }
 
   const priceLine = [price, duration].filter(Boolean).join(' • ');
+  const normalizedPhone = normalizeRuPhoneDigits(phone);
+  const clickablePhone = normalizedPhone ? `+${normalizedPhone}` : phone;
+
   const lines = [
     '✂️ <b>Новая заявка с сайта KULT</b>',
     '',
     `👤 <b>Клиент:</b> ${escapeHtml(name)}`,
-    `📞 <b>Телефон:</b> ${escapeHtml(phone)}`,
+    `📞 <b>Телефон:</b> ${escapeHtml(clickablePhone)}`,
     `💈 <b>Услуга:</b> ${escapeHtml(service)}`,
     priceLine ? `💳 <b>Прайс:</b> ${escapeHtml(priceLine)}` : null,
     `👩 <b>Мастер:</b> ${escapeHtml(master)}`,
     `🕒 <b>Время:</b> ${escapeHtml(time)}`
   ].filter((line) => line !== null);
 
+  const replyText = `Здравствуйте, ${name}! Вы оставляли заявку в KULT Studio (${service}, желаемое время: ${time}). Подскажите, на какой точный час вас записать?`;
+
+  const inlineKeyboard =
+    normalizedPhone.length === 11
+      ? [
+          [
+            {
+              text: '💬 Ответить в WhatsApp',
+              url: `https://wa.me/${normalizedPhone}?text=${encodeURIComponent(replyText)}`
+            },
+            {
+              text: '✈️ Написать в Telegram',
+              url: `https://t.me/+${normalizedPhone}`
+            }
+          ]
+        ]
+      : [];
+
   try {
+    const body = {
+      chat_id: chatId,
+      text: lines.join('\n'),
+      parse_mode: 'HTML',
+      disable_web_page_preview: true
+    };
+
+    if (inlineKeyboard.length > 0) {
+      body.reply_markup = { inline_keyboard: inlineKeyboard };
+    }
+
     const tgResponse = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        chat_id: chatId,
-        text: lines.join('\n'),
-        parse_mode: 'HTML',
-        disable_web_page_preview: true
-      })
+      body: JSON.stringify(body)
     });
 
     if (!tgResponse.ok) {
